@@ -1,0 +1,15 @@
+# Sample / customer data — never commit
+*.csv
+*.xlsx
+*.xls
+*.zip
+sample-data/
+
+# Secrets
+.env
+.dev.vars
+
+# Build
+node_modules/
+.wrangler/
+dist/
